@@ -26,20 +26,14 @@ The system is simulated in a **3D periodic box** using the **minimum image conve
 
 - **Equations of Motion**  
   Newton’s second law:  
-  \[
-  m \frac{d^2 \mathbf{r}}{dt^2} = \mathbf{F}
-  \]
+  m · d²r / dt² = F
 
 - **Interatomic Potential**  
-  Lennard-Jones potential:
-  \[
-  U(r) = 4\epsilon \left[ \left(\frac{\sigma}{r}\right)^{12} - \left(\frac{\sigma}{r}\right)^6 \right]
-  \]
+  Lennard–Jones potential:  
+  U(r) = 4ε [ (σ / r)¹² − (σ / r)⁶ ]
 
-- **Force Calculation**
-  \[
-  \mathbf{F}(r) = -\nabla U(r)
-  \]
+- **Force Calculation**  
+  F(r) = −∇U(r)
 
 - **Time Integration**  
   Velocity Verlet algorithm is used for stable and energy-conserving integration.
